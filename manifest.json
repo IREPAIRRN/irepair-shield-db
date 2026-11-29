@@ -1,28 +1,28 @@
 {
-  "built_at": "2026-11-28T13:05:26.354Z",
+  "built_at": "2026-11-29T13:27:31.948Z",
   "files": {
     "malware-signatures.json": {
-      "version": 20261128,
-      "updated": "2026-11-28",
+      "version": 20261129,
+      "updated": "2026-11-29",
       "bytes": 54120,
-      "sha256": "5f417c8f1ea29ea66fb83e16a85021997be53fbdd6e8a2549218e7156cd23cb5"
+      "sha256": "4346330285a89a791a965b7b1d976f338fa8f8b051952657554700a7be97d1e7"
     },
     "malware-hashes-core.json": {
-      "version": 20261128,
-      "updated": "2026-11-28",
-      "bytes": 684278,
-      "sha256": "5b8d2c308ee462ac40c7656758afae7e3dfd12b9ce679f45c28d6a332c5a00ce"
+      "version": 20261129,
+      "updated": "2026-11-29",
+      "bytes": 684474,
+      "sha256": "a67d74604afbcd196cd1556ca941413ea14d6dc32f11bacb47d2d55c742b8c7a"
     },
     "malware-iocs.json": {
-      "version": 20261128,
-      "updated": "2026-11-28",
-      "bytes": 2643383,
-      "sha256": "c5b08d880df718d52d8e94e08f7cce484bb0f89fb6c1f9c3c477eff05f2b65f4"
+      "version": 20261129,
+      "updated": "2026-11-29",
+      "bytes": 2669679,
+      "sha256": "04fcd7038e5bff5f0b95a505db1bccaf08854cc4d05277e912634a4111f8fa3b"
     }
   },
   "entries": {
     "signatures": 618,
-    "hashes": 3656,
+    "hashes": 3657,
     "iocs": 7467
   },
   "ioc_breakdown": {
@@ -68,29 +68,29 @@
   "webhosts": {
     "tif": {
       "file": "webhosts-tif.txt",
-      "version": 20261128,
-      "updated": "2026-11-28",
-      "count": 871833,
-      "bytes": 15795227,
-      "sha256": "dd22c0e96a8240b82384f535abb7c8cb4a0ed76bb730c4b3290e19fa81964da3"
+      "version": 20261129,
+      "updated": "2026-11-29",
+      "count": 876394,
+      "bytes": 15846800,
+      "sha256": "60e8d83fedaa7c000c8b5b0e52f2bca314eb392839023891e9c2f8ceb2e71d7c"
     },
     "popupads": {
       "file": "webhosts-popupads.txt",
-      "version": 20261128,
-      "updated": "2026-11-28",
-      "count": 71315,
-      "bytes": 1300778,
-      "sha256": "956e6a4800dbe3281280d9a6564bcd9e630792e5499fb463a339746726b69307"
+      "version": 20261129,
+      "updated": "2026-11-29",
+      "count": 71581,
+      "bytes": 1305920,
+      "sha256": "6adadeba1e9c39a760dceea80daca8b73bfe8b85d4bceeae53acb468a9e8802d"
     }
   },
   "webhosts_attribution": "Pop-up/ad, scam and threat host data: HaGeZi DNS Blocklists – https://github.com/hagezi/dns-blocklists (GPL-3.0)",
   "adware_sdk": {
     "file": "adware-sdk.txt",
-    "version": 20261128,
-    "updated": "2026-11-28",
+    "version": 20261129,
+    "updated": "2026-11-29",
     "count": 45,
     "bytes": 2187,
-    "sha256": "019d12d4ef6a287759f51480724c25466a860798600ce2f30d256f92e414a6a8",
+    "sha256": "88cf07493507239eec0367337f7d4d5142828204877efac2735cd3b08e5c955d",
     "license_file": "LICENSE-ODbL-1.0.txt"
   },
   "adware_sdk_attribution": "Contains information from the Exodus Privacy tracker database, which is made available under the Open Database License (ODbL)"
