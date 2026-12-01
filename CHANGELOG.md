@@ -2,6 +2,13 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-01 · 17:43 UTC
+
+- **package signatures**: +20 / −0 (now 638)
+  - added — Mirax 19, Mirax (dropper) 1
+- **APK hashes**: +7 / −0 (now 3,670)
+  - added — UltraMob 3, Unknown 3, SilentNet 1
+
 ## 2026-11-30 · 15:33 UTC
 
 - **APK hashes**: +6 / −0 (now 3,663)
