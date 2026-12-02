@@ -2,6 +2,13 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-02 · 17:15 UTC
+
+- **APK hashes**: +102 / −0 (now 3,772)
+  - added — Unknown 97, BTMobRat 2, TZRat 2, BtmobRAT 1
+- **domains**: +12 / −0 (now 6,566)
+  - added — TZRat 12
+
 ## 2026-12-01 · 17:43 UTC
 
 - **package signatures**: +20 / −0 (now 638)
