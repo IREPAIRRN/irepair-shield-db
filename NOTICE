@@ -144,6 +144,17 @@ The hash database and the IOC set also include indicators from:
    with the distribution. THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY
    EXPRESS OR IMPLIED WARRANTIES ARE DISCLAIMED (BSD 2-Clause). ESET does not endorse iRepair Shield.
 
+Android model names (bundled in the application)
+------------------------------------------------
+electron/android-model-names.json — model code → commercial name, from Google's «Google Play supported devices»
+list (https://support.google.com/googleplay/answer/1727131) through its daily mirror
+https://github.com/androidtrackers/certified-android-devices — MIT License, Copyright (c) 2019 yshalsager.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files, to deal in the Software without restriction, subject to this copyright notice and this
+permission notice being included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED
+"AS IS", WITHOUT WARRANTY OF ANY KIND. Changes made: only the codes listed under ONE name were kept. Google and
+the mirror's author do not endorse iRepair Shield.
+
 Fonts (bundled in the application)
 ----------------------------------
 The interface uses the Inter and JetBrains Mono typefaces, bundled from the @fontsource/inter and
