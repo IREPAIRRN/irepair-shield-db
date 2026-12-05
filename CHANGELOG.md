@@ -2,6 +2,11 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-05 · 13:25 UTC
+
+- **APK hashes**: +3 / −0 (now 3,799)
+  - added — Unknown 2, NFCGate 1
+
 ## 2026-12-04 · 05:17 UTC
 
 - **APK hashes**: +21 / −0 (now 3,796)
