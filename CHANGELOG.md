@@ -2,6 +2,11 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-06 · 13:35 UTC
+
+- **APK hashes**: +8 / −0 (now 3,807)
+  - added — Unknown 6, AetherC2 2
+
 ## 2026-12-05 · 13:25 UTC
 
 - **APK hashes**: +3 / −0 (now 3,799)
