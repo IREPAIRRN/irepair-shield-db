@@ -2,6 +2,11 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-08 · 04:40 UTC
+
+- **APK hashes**: +8 / −0 (now 3,842)
+  - added — Unknown 8
+
 ## 2026-12-07 · 15:29 UTC
 
 - **APK hashes**: +27 / −0 (now 3,834)
