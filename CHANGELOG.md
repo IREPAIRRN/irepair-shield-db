@@ -2,6 +2,17 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-10 · 05:58 UTC
+
+- **APK hashes**: +44 / −0 (now 3,890)
+  - added — Unknown 37, AndroidBanker 7
+- **app packages**: +4 / −0 (now 720)
+  - added — UltraMob (Robco) 4
+- **process names**: +1 / −0 (now 84)
+  - added — UltraMob (Robco) 1
+- **domains**: +4 / −0 (now 6,570)
+  - added — UltraMob (Robco) 4
+
 ## 2026-12-09 · 01:28 UTC
 
 - **APK hashes**: +4 / −0 (now 3,846)

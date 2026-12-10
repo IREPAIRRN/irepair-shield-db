@@ -1,35 +1,35 @@
 {
-  "built_at": "2026-12-09T01:28:18.373Z",
+  "built_at": "2026-12-10T05:58:51.381Z",
   "files": {
     "malware-signatures.json": {
-      "version": 20261209,
-      "updated": "2026-12-09",
+      "version": 20261210,
+      "updated": "2026-12-10",
       "bytes": 55699,
-      "sha256": "ef2ec0f02c5e841decc85d3b27b889095cde7b44b115b42f62d65627912f27cf"
+      "sha256": "5ca5e8482c796a5715fb6d61c2e85557a36db41e6ebc19ac0e28fb30da6d9d40"
     },
     "malware-hashes-core.json": {
-      "version": 20261209,
-      "updated": "2026-12-09",
-      "bytes": 719082,
-      "sha256": "26164f0650f9d7c2856c3775f30b5027413716770e69fa5fdbe0aec8768f7754"
+      "version": 20261210,
+      "updated": "2026-12-10",
+      "bytes": 727256,
+      "sha256": "8ef0f12ed5f079b03257e70905e3b3477d9a74a08b88fb03cb31702cc5b01eef"
     },
     "malware-iocs.json": {
-      "version": 20261209,
-      "updated": "2026-12-09",
-      "bytes": 2987707,
-      "sha256": "8e758a9d5bc7a8427c7b7ebaa4a113272485779511619eea25805cf5a8fc0402"
+      "version": 20261210,
+      "updated": "2026-12-10",
+      "bytes": 3006321,
+      "sha256": "27712b8d89c36ba079e42f6317883f48999bb5ef8bbeacade363d4300cab39d9"
     }
   },
   "entries": {
     "signatures": 638,
-    "hashes": 3846,
-    "iocs": 7479
+    "hashes": 3890,
+    "iocs": 7488
   },
   "ioc_breakdown": {
-    "packages": 716,
-    "processes": 83,
+    "packages": 720,
+    "processes": 84,
     "paths": 49,
-    "domains": 6566,
+    "domains": 6570,
     "emails": 65
   },
   "sources": {
@@ -47,6 +47,7 @@
       "Amnesty MVT / Citizen Lab (via build-iocs.js)",
       "CERT-AGID (AgID) campaign IoC (CC BY 4.0)",
       "Security Without Borders (Exodus, 2019)",
+      "Osservatorio Nessuno, UltraMob (30/11/2026)",
       "AssoEchap stalkerware-indicators (CC BY 4.0)",
       "ThreatFox abuse.ch (CC0)",
       "URLhaus abuse.ch (CC0)",
@@ -61,36 +62,35 @@
       "MVT: Quadream KingSpawn",
       "MVT: Operation Triangulation",
       "MVT: WyrmSpy and DragonEgg",
-      "MVT: Wintego Helios",
-      "MVT: NoviSpy"
+      "MVT: Wintego Helios"
     ]
   },
   "webhosts": {
     "tif": {
       "file": "webhosts-tif.txt",
-      "version": 20261209,
-      "updated": "2026-12-09",
-      "count": 825314,
-      "bytes": 14730189,
-      "sha256": "7eae1091708ed0f4f5c33fd0f925cfd10e857af27b28f0ada9fd849c05c0b8f3"
+      "version": 20261210,
+      "updated": "2026-12-10",
+      "count": 821559,
+      "bytes": 14667885,
+      "sha256": "64ed5e99720376159f57e500b4e14003abd3850a116d81339ddf7609aa45d326"
     },
     "popupads": {
       "file": "webhosts-popupads.txt",
-      "version": 20261209,
-      "updated": "2026-12-09",
-      "count": 69995,
-      "bytes": 1281279,
-      "sha256": "7d9e500c61128df09212fd806c5b93f70646d87746b5476fc30dc8b4dd4398aa"
+      "version": 20261210,
+      "updated": "2026-12-10",
+      "count": 70290,
+      "bytes": 1287048,
+      "sha256": "8f528d782edb30e9e8380af7f85a7ba32d2691b8ee7a152fc09f73e35064ae58"
     }
   },
   "webhosts_attribution": "Pop-up/ad, scam and threat host data: HaGeZi DNS Blocklists – https://github.com/hagezi/dns-blocklists (GPL-3.0)",
   "adware_sdk": {
     "file": "adware-sdk.txt",
-    "version": 20261209,
-    "updated": "2026-12-09",
+    "version": 20261210,
+    "updated": "2026-12-10",
     "count": 45,
     "bytes": 2187,
-    "sha256": "b2274854e7c021e3dbe898df65987b1ca30ee3d826af3be3100ff31fd679d0ea",
+    "sha256": "777735ed6917c3b7cf34d573c679f6ba0ddd6c32be6e70381a85afeabadc6631",
     "license_file": "LICENSE-ODbL-1.0.txt"
   },
   "adware_sdk_attribution": "Contains information from the Exodus Privacy tracker database, which is made available under the Open Database License (ODbL)"
