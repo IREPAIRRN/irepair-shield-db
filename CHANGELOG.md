@@ -2,6 +2,11 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-11 · 07:50 UTC
+
+- **APK hashes**: +19 / −0 (now 3,909)
+  - added — BankBot 14, Unknown 5
+
 ## 2026-12-10 · 05:58 UTC
 
 - **APK hashes**: +44 / −0 (now 3,890)
