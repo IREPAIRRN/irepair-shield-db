@@ -2,6 +2,15 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-12 · 07:53 UTC
+
+- **APK hashes**: +15 / −0 (now 3,924)
+  - added — BankBot 7, Unknown 7, Mirai 1
+- **process names**: +1 / −0 (now 85)
+  - added — Robco Ultramob 1
+- **domains**: +1 / −0 (now 6,571)
+  - added — Robco Ultramob 1
+
 ## 2026-12-11 · 07:50 UTC
 
 - **APK hashes**: +19 / −0 (now 3,909)
