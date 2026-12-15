@@ -2,6 +2,13 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-15 · 12:14 UTC
+
+- **APK hashes**: +81 / −0 (now 4,026)
+  - added — Unknown 71, BtmobRAT 6, IRATA 2, Mirai 1, SpyNote 1
+- **domains**: +24 / −0 (now 6,595)
+  - added — Keenadu (Kaspersky 2026) 24
+
 ## 2026-12-13 · 06:07 UTC
 
 - **APK hashes**: +21 / −0 (now 3,945)
