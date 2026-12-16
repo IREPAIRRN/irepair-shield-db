@@ -2,6 +2,11 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-16 · 00:26 UTC
+
+- **APK hashes**: +5 / −0 (now 4,031)
+  - added — Unknown 4, BtmobRAT 1
+
 ## 2026-12-15 · 12:14 UTC
 
 - **APK hashes**: +81 / −0 (now 4,026)
