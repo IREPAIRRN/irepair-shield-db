@@ -2,6 +2,11 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-22 · 11:41 UTC
+
+- **APK hashes**: +17 / −0 (now 4,128)
+  - added — Unknown 12, GhostBatRAT 3, YkauyuRAT 2
+
 ## 2026-12-21 · 11:54 UTC
 
 - **APK hashes**: +12 / −0 (now 4,111)
