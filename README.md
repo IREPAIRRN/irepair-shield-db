@@ -10,13 +10,13 @@ di spyware mercenario. Viene ricostruito, firmato e pubblicato qui ogni giorno i
 
 ## Today
 
-Last build: **2026-12-22 11:41 UTC**
+Last build: **2026-12-23 11:32 UTC**
 
 | File | What it holds | Entries | Version |
 |---|---|---:|---|
-| `malware-signatures.json` | Android package names of known stalkerware / malware | 638 | v20261222 |
-| `malware-hashes-core.json` | SHA-256 of known malicious Android APKs | 4,128 | v20261222 |
-| `malware-iocs.json` | Indicators of stalkerware and mercenary spyware (Android + iPhone) | 7,514 | v20261222 |
+| `malware-signatures.json` | Android package names of known stalkerware / malware | 638 | v20261223 |
+| `malware-hashes-core.json` | SHA-256 of known malicious Android APKs | 4,154 | v20261223 |
+| `malware-iocs.json` | Indicators of stalkerware and mercenary spyware (Android + iPhone) | 7,514 | v20261223 |
 
 Indicators by kind: 720 app packages · 85 process names · 49 file paths · 6,595 domains · 65 e-mail accounts.
 
@@ -60,13 +60,13 @@ Indicators:
 Browser-check host lists (`webhosts-*.txt`, used only to compare the sites a phone's browser lets send
 notifications; a match is "on a pop-up / ad list" or "on a threat intelligence list", never proof of malware):
 - Pop-up/ad, scam and threat host data: HaGeZi DNS Blocklists – https://github.com/hagezi/dns-blocklists (GPL-3.0)
-  - `webhosts-tif.txt`: 879,949 domains, v20261222
-  - `webhosts-popupads.txt`: 72,316 domains, v20261222
+  - `webhosts-tif.txt`: 878,946 domains, v20261223
+  - `webhosts-popupads.txt`: 72,469 domains, v20261223
 - These files are redistributed under GPL-3.0 with the author's permission; the licence text is in
   [LICENSE-HAGEZI-GPL-3.0.txt](LICENSE-HAGEZI-GPL-3.0.txt). Each file keeps HaGeZi's original header and states
   that it was converted (normalised and sorted) and when.
 
-Advertising-SDK fingerprints (`adware-sdk.txt`, 45 Java package prefixes, v20261222):
+Advertising-SDK fingerprints (`adware-sdk.txt`, 45 Java package prefixes, v20261223):
 - Contains information from the Exodus Privacy tracker database, which is made available under the Open Database License (ODbL)
 - Source: Exodus Privacy — https://etip.exodus-privacy.eu.org. **Taken from Exodus Privacy, MODIFIED.**
 - Licence: **Open Database License (ODbL) 1.0** — see [LICENSE-ODbL-1.0.txt](LICENSE-ODbL-1.0.txt),
