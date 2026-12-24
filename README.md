@@ -10,15 +10,15 @@ di spyware mercenario. Viene ricostruito, firmato e pubblicato qui ogni giorno i
 
 ## Today
 
-Last build: **2026-12-24 11:34 UTC**
+Last build: **2026-12-24 12:08 UTC**
 
 | File | What it holds | Entries | Version |
 |---|---|---:|---|
 | `malware-signatures.json` | Android package names of known stalkerware / malware | 638 | v20261224 |
-| `malware-hashes-core.json` | SHA-256 of known malicious Android APKs | 4,169 | v20261224 |
-| `malware-iocs.json` | Indicators of stalkerware and mercenary spyware (Android + iPhone) | 7,514 | v20261224 |
+| `malware-hashes-core.json` | SHA-256 of known malicious Android APKs | 4,170 | v20261224 |
+| `malware-iocs.json` | Indicators of stalkerware and mercenary spyware (Android + iPhone) | 7,543 | v20261224 |
 
-Indicators by kind: 720 app packages · 85 process names · 49 file paths · 6,595 domains · 65 e-mail accounts.
+Indicators by kind: 720 app packages · 85 process names · 52 file paths · 6,621 domains · 65 e-mail accounts.
 
 What changed day by day: [CHANGELOG.md](CHANGELOG.md).
 
@@ -48,7 +48,7 @@ Indicators:
 - CERT-AGID (AgID) campaign IoC (CC BY 4.0)
 - Security Without Borders (Exodus, 2019)
 - Osservatorio Nessuno, UltraMob (30/11/2026)
-- Kaspersky Securelist, Keenadu (17/02/2026)
+- Kaspersky Keenadu/Triada, ESET GhostBroker, CloudSEK MOTT
 - AssoEchap / Coalition Against Stalkerware — stalkerware-indicators (CC BY 4.0)
 - ThreatFox abuse.ch (CC0)
 - URLhaus abuse.ch (CC0)

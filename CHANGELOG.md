@@ -2,6 +2,15 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-24 · 12:08 UTC
+
+- **APK hashes**: +1 / −0 (now 4,170)
+  - added — Unknown 1
+- **file paths**: +3 / −0 (now 52)
+  - added — MOTT.ADB botnet (CloudSEK 2026) 3
+- **domains**: +26 / −0 (now 6,621)
+  - added — Triada (Kaspersky 2025) 23, GhostBroker / DarkSwordBroker (ESET 2026) 3
+
 ## 2026-12-24 · 11:34 UTC
 
 - **APK hashes**: +15 / −0 (now 4,169)

@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-24T11:34:45.353Z",
+  "built_at": "2026-12-24T12:08:41.550Z",
   "files": {
     "malware-signatures.json": {
       "version": 20261224,
@@ -10,26 +10,26 @@
     "malware-hashes-core.json": {
       "version": 20261224,
       "updated": "2026-12-24",
-      "bytes": 778395,
-      "sha256": "59aa31ed9cc8a99fad648354842aca5b98a9f4e987f6c554c5b1da3f04255baf"
+      "bytes": 778579,
+      "sha256": "e2ae55aebbab1dbb4946aed45fd62915bfd26a3733eb559b6924eb1aa1ca11d0"
     },
     "malware-iocs.json": {
       "version": 20261224,
       "updated": "2026-12-24",
-      "bytes": 3350426,
-      "sha256": "20c461dff965b0e4592eee880462ac5819cf22052236f0b88d23ea634650bd57"
+      "bytes": 3352620,
+      "sha256": "b9fe5ecf1846b0c7869eca451cb6ba253939ba3a076cb9b5210da1ca01dc5921"
     }
   },
   "entries": {
     "signatures": 638,
-    "hashes": 4169,
-    "iocs": 7514
+    "hashes": 4170,
+    "iocs": 7543
   },
   "ioc_breakdown": {
     "packages": 720,
     "processes": 85,
-    "paths": 49,
-    "domains": 6595,
+    "paths": 52,
+    "domains": 6621,
     "emails": 65
   },
   "sources": {
@@ -48,7 +48,7 @@
       "CERT-AGID (AgID) campaign IoC (CC BY 4.0)",
       "Security Without Borders (Exodus, 2019)",
       "Osservatorio Nessuno, UltraMob (30/11/2026)",
-      "Kaspersky Securelist, Keenadu (17/02/2026)",
+      "Kaspersky Keenadu/Triada, ESET GhostBroker, CloudSEK MOTT",
       "AssoEchap stalkerware-indicators (CC BY 4.0)",
       "ThreatFox abuse.ch (CC0)",
       "URLhaus abuse.ch (CC0)",
