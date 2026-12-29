@@ -10,15 +10,15 @@ di spyware mercenario. Viene ricostruito, firmato e pubblicato qui ogni giorno i
 
 ## Today
 
-Last build: **2026-12-28 13:14 UTC**
+Last build: **2026-12-29 00:19 UTC**
 
 | File | What it holds | Entries | Version |
 |---|---|---:|---|
-| `malware-signatures.json` | Android package names of known stalkerware / malware | 638 | v20261228 |
-| `malware-hashes-core.json` | SHA-256 of known malicious Android APKs | 4,400 | v20261228 |
-| `malware-iocs.json` | Indicators of stalkerware and mercenary spyware (Android + iPhone) | 7,543 | v20261228 |
+| `malware-signatures.json` | Android package names of known stalkerware / malware | 638 | v20261229 |
+| `malware-hashes-core.json` | SHA-256 of known malicious Android APKs | 4,455 | v20261229 |
+| `malware-iocs.json` | Indicators of stalkerware and mercenary spyware (Android + iPhone) | 7,562 | v20261229 |
 
-Indicators by kind: 720 app packages · 85 process names · 52 file paths · 6,621 domains · 65 e-mail accounts.
+Indicators by kind: 720 app packages · 85 process names · 52 file paths · 6,640 domains · 65 e-mail accounts.
 
 What changed day by day: [CHANGELOG.md](CHANGELOG.md).
 
@@ -49,32 +49,23 @@ Indicators:
 - Security Without Borders (Exodus, 2019)
 - Osservatorio Nessuno, UltraMob (30/11/2026)
 - Kaspersky Keenadu/Triada, ESET GhostBroker, CloudSEK MOTT
+- Cyble CRIL, CorpMDM (22/12/2026)
 - AssoEchap / Coalition Against Stalkerware — stalkerware-indicators (CC BY 4.0)
 - ThreatFox abuse.ch (CC0)
 - URLhaus abuse.ch (CC0)
 - ipsw.me (iOS versions)
 - endoflife.date (Android support, MIT)
 - CISA KEV (exploited Android flaws)
-- Amnesty International Security Lab and partners — Mobile Verification Toolkit indicator sets, including: NSO Group Pegasus, Predator Spyware, RCS Lab Spyware, Stalkerware, Surveillance campaign linked to mercenary spyware compa…, Quadream KingSpawn, Operation Triangulation, WyrmSpy and DragonEgg
+- Amnesty International Security Lab and partners — Mobile Verification Toolkit indicator sets, including: NSO Group Pegasus, Predator Spyware, RCS Lab Spyware, Stalkerware, Surveillance campaign linked to mercenary spyware compa…, Quadream KingSpawn, Operation Triangulation
 
 Browser-check host lists (`webhosts-*.txt`, used only to compare the sites a phone's browser lets send
 notifications; a match is "on a pop-up / ad list" or "on a threat intelligence list", never proof of malware):
 - Pop-up/ad, scam and threat host data: HaGeZi DNS Blocklists – https://github.com/hagezi/dns-blocklists (GPL-3.0)
-  - `webhosts-tif.txt`: 870,686 domains, v20261228
-  - `webhosts-popupads.txt`: 73,675 domains, v20261228
+  - `webhosts-tif.txt`: 867,757 domains, v20261229
+  - `webhosts-popupads.txt`: 73,804 domains, v20261229
 - These files are redistributed under GPL-3.0 with the author's permission; the licence text is in
   [LICENSE-HAGEZI-GPL-3.0.txt](LICENSE-HAGEZI-GPL-3.0.txt). Each file keeps HaGeZi's original header and states
   that it was converted (normalised and sorted) and when.
-
-Advertising-SDK fingerprints (`adware-sdk.txt`, 45 Java package prefixes, v20261228):
-- Contains information from the Exodus Privacy tracker database, which is made available under the Open Database License (ODbL)
-- Source: Exodus Privacy — https://etip.exodus-privacy.eu.org. **Taken from Exodus Privacy, MODIFIED.**
-- Licence: **Open Database License (ODbL) 1.0** — see [LICENSE-ODbL-1.0.txt](LICENSE-ODbL-1.0.txt),
-  which also states exactly how the selection was made (ODbL 4.6). This file is published under the ODbL itself,
-  free, with no account and no licence check, and is deliberately **kept out of every other file here** — it is
-  not merged into `malware-iocs.json`.
-- A match means an app carries aggressive advertising SDKs. It is a question for the technician to put to the
-  customer, never proof of malware and never part of a phone's spyware score.
 
 ## How the app uses it
 

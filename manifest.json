@@ -1,35 +1,35 @@
 {
-  "built_at": "2026-12-28T13:14:25.679Z",
+  "built_at": "2026-12-29T00:19:09.454Z",
   "files": {
     "malware-signatures.json": {
-      "version": 20261228,
-      "updated": "2026-12-28",
+      "version": 20261229,
+      "updated": "2026-12-29",
       "bytes": 55699,
-      "sha256": "e83350711c3f16d4a29bc9a196ebb58060c0267f1891e38a4c750e7465953442"
+      "sha256": "b2baa2ea28da4e39331b67d541a79c0c884860e3c3a0aba54bc8248286264d0a"
     },
     "malware-hashes-core.json": {
-      "version": 20261228,
-      "updated": "2026-12-28",
-      "bytes": 820951,
-      "sha256": "b6ce907b22bd68fa06227112895d55f3fc1ae5ca11cf18f89e90f43d2534cbb0"
+      "version": 20261229,
+      "updated": "2026-12-29",
+      "bytes": 831434,
+      "sha256": "388c50a60d7c8183f6011ce7200816f8a4c5f0cd9b17f3820f4e428534171bf0"
     },
     "malware-iocs.json": {
-      "version": 20261228,
-      "updated": "2026-12-28",
-      "bytes": 3458112,
-      "sha256": "00116e2edaaac11d425527c76286d6a87f520f22a13c5bf9dd518ac2476cba77"
+      "version": 20261229,
+      "updated": "2026-12-29",
+      "bytes": 3485423,
+      "sha256": "b3d211d861955a80c2c7b1784b29982dacfdc0af41628cbcc07b41e4ee77126f"
     }
   },
   "entries": {
     "signatures": 638,
-    "hashes": 4400,
-    "iocs": 7543
+    "hashes": 4455,
+    "iocs": 7562
   },
   "ioc_breakdown": {
     "packages": 720,
     "processes": 85,
     "paths": 52,
-    "domains": 6621,
+    "domains": 6640,
     "emails": 65
   },
   "sources": {
@@ -49,6 +49,7 @@
       "Security Without Borders (Exodus, 2019)",
       "Osservatorio Nessuno, UltraMob (30/11/2026)",
       "Kaspersky Keenadu/Triada, ESET GhostBroker, CloudSEK MOTT",
+      "Cyble CRIL, CorpMDM (22/12/2026)",
       "AssoEchap stalkerware-indicators (CC BY 4.0)",
       "ThreatFox abuse.ch (CC0)",
       "URLhaus abuse.ch (CC0)",
@@ -61,37 +62,26 @@
       "MVT: Stalkerware",
       "MVT: Surveillance campaign linked to mercenary spyware compa",
       "MVT: Quadream KingSpawn",
-      "MVT: Operation Triangulation",
-      "MVT: WyrmSpy and DragonEgg"
+      "MVT: Operation Triangulation"
     ]
   },
   "webhosts": {
     "tif": {
       "file": "webhosts-tif.txt",
-      "version": 20261228,
-      "updated": "2026-12-28",
-      "count": 870686,
-      "bytes": 15461403,
-      "sha256": "d0c8e0b7cd9486ada1a67e76e25c43776bbf505535155be55ce1585bece1b580"
+      "version": 20261229,
+      "updated": "2026-12-29",
+      "count": 867757,
+      "bytes": 15410873,
+      "sha256": "02fe0542040d573f481130c7c1ec1d3ed9849bf539a281fe6a052c4bdb44f90a"
     },
     "popupads": {
       "file": "webhosts-popupads.txt",
-      "version": 20261228,
-      "updated": "2026-12-28",
-      "count": 73675,
-      "bytes": 1353059,
-      "sha256": "129aff48596506c8dffa11ef4e9b7e16de0960a417498bb90b426045cfafe827"
+      "version": 20261229,
+      "updated": "2026-12-29",
+      "count": 73804,
+      "bytes": 1355470,
+      "sha256": "094a7056b763034fa6d2ef9d498d7174af4da691de69cae0af76a0aa89770b1b"
     }
   },
-  "webhosts_attribution": "Pop-up/ad, scam and threat host data: HaGeZi DNS Blocklists – https://github.com/hagezi/dns-blocklists (GPL-3.0)",
-  "adware_sdk": {
-    "file": "adware-sdk.txt",
-    "version": 20261228,
-    "updated": "2026-12-28",
-    "count": 45,
-    "bytes": 2187,
-    "sha256": "b86d15bd3c71bc3d08f4b66b698228e5c7880f0b293e8b41520bd405330bafb3",
-    "license_file": "LICENSE-ODbL-1.0.txt"
-  },
-  "adware_sdk_attribution": "Contains information from the Exodus Privacy tracker database, which is made available under the Open Database License (ODbL)"
+  "webhosts_attribution": "Pop-up/ad, scam and threat host data: HaGeZi DNS Blocklists – https://github.com/hagezi/dns-blocklists (GPL-3.0)"
 }

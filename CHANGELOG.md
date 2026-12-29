@@ -2,6 +2,13 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2026-12-29 · 00:19 UTC
+
+- **APK hashes**: +55 / −0 (now 4,455)
+  - added — Unknown 47, RatHat 4, CorpMDM 2, GhostBroker 2
+- **domains**: +19 / −0 (now 6,640)
+  - added — CorpMDM (Cyble 2026) 8, CorpMDM (Cyble 2026, historical) 5, GGOL phishing (Cyble 2026) 5, GhostBroker / DarkSwordBroker (ESET 2026) 1
+
 ## 2026-12-28 · 13:14 UTC
 
 - **APK hashes**: +100 / −0 (now 4,400)
