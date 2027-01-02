@@ -2,6 +2,17 @@
 
 What changed in each automated update, newest first. Counts only — the exact entries are in the commit diff.
 
+## 2027-01-02 · 11:32 UTC
+
+- **package signatures**: +1 / −0 (now 639)
+  - added — Hoverwatch 1
+- **APK hashes**: +103 / −0 (now 4,848)
+  - added — GhostBatRAT 53, Unknown 30, RatHat 12, BtmobRAT 5, MoniMaster 2, Hoverwatch 1
+- **app packages**: +1 / −0 (now 721)
+  - added — Stalkerware 1
+- **domains**: +10 / −0 (now 6,650)
+  - added — ClevGuard 5, Hoverwatch 3, Stalkerware 2
+
 ## 2027-01-01 · 12:53 UTC
 
 - **APK hashes**: +100 / −0 (now 4,745)
